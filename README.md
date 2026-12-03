@@ -5,6 +5,7 @@ https://leetcode.com/problemset/algorithms/
 ## 可改進
 * 1534 
 * 494 
+3947
 
 # 背包
 1049：0/1 背包，最大化
@@ -14,3 +15,6 @@ https://leetcode.com/problemset/algorithms/
 279：完全背包，最小化
 474：二維 0/1 背包
 3946：混合背包
+
+# 貪心算法
+3947 
