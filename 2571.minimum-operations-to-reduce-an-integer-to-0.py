@@ -6,14 +6,32 @@
 
 # @lc code=start
 class Solution:
-    def minOperations(self, n: int) -> int:
-        b = bin(n)[2:]
+    def minOperations(self, n: int) -> int:        
+        def countLast1(b):
+            cnt = 0
+            while int(b) & 1:
+                cnt += 1
+                b >>= 1
 
-        cnt0 = b.count('0')
-        cnt1 = len(b) - cnt0
-        ans = min(cnt0 + 2, cnt1)
+            return cnt
+
+        ans = 0
+
+        while n != 0:            
+            if n % 2 == 0:
+                n >>= 1
+
+            else:
+                cnt = countLast1(n)
+                if cnt == 1:
+                    n -= 1
+                else:
+                    n += 1
+
+                ans += 1
 
         return ans
+            
 # @lc code=end
 
 n = 39

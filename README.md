@@ -7,7 +7,10 @@ https://leetcode.com/problemset/algorithms/
 * 494 
 3947
 
-# 背包
+## 字串操作
+1190
+
+## 背包
 1049：0/1 背包，最大化
 494：0/1 背包，計數
 322：完全背包，最小化
@@ -16,5 +19,6 @@ https://leetcode.com/problemset/algorithms/
 474：二維 0/1 背包
 3946：混合背包
 
-# 貪心算法
+## 貪心算法
 3947 
+
