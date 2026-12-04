@@ -7,6 +7,16 @@ https://leetcode.com/problemset/algorithms/
 * 494 
 3947
 
+| 題名 | 題號 | 難度 | Memo|
+| --- | --- | --- |--- |
+|3884|First Matching Character From Both Ends|easy|雙指針|
+
+
+
+
+
+                   
+
 ## 字串操作
 1190
 
@@ -21,4 +31,6 @@ https://leetcode.com/problemset/algorithms/
 
 ## 貪心算法
 3947 
+
+
 
