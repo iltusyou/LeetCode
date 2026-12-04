@@ -9,7 +9,9 @@ https://leetcode.com/problemset/algorithms/
 
 | 題名 | 題號 | 難度 | Memo|
 | --- | --- | --- |--- |
-|3884|First Matching Character From Both Ends|easy|雙指針|
+|1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
+|2425|Bitwise XOR of All Pairings|m|XOR 計算|
+|3884|First Matching Character From Both Ends|e|雙指針|
 
 
 
