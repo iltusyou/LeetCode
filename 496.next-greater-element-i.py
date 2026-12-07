@@ -11,19 +11,16 @@ from collections import defaultdict
 class Solution:
     def nextGreaterElement(self, nums1: List[int], nums2: List[int]) -> List[int]:
         res = []
-        hash = {}
+        next_greater = {}
         stack = []
 
         for n in nums2:            
             while len(stack)> 0 and stack[-1] < n:                    
-                    hash[stack.pop()] = n                                                    
+                    next_greater[stack.pop()] = n                                                    
             stack.append(n)            
 
-
-        print(hash)
-
         for i in range(len(nums1)):
-            res.append(hash.get(nums1[i], -1))
+            res.append(next_greater.get(nums1[i], -1))
                 
         return res
         
