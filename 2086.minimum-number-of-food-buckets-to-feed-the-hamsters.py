@@ -6,21 +6,20 @@
 
 # @lc code=start
 class Solution:
-    def minimumBuckets(self, hamsters: str) -> int:
-        hamsters = [c for c in hamsters]        
+    def minimumBuckets(self, hamsters: str) -> int:            
         n = len(hamsters)
 
+        food = -1
         ans = 0
         for i, x in enumerate(hamsters):
             if x == 'H':
-                if i > 0 and hamsters[i-1] == 'F':
+                if i > 0 and i-1 == food:
                     continue
 
                 if i < n-1 and hamsters[i+1] == '.':
-                    hamsters[i+1] = 'F'
+                    food = i+1
                     ans += 1
-                elif i > 0 and hamsters[i-1] == '.':
-                    hamsters[i-1] = 'F'
+                elif i > 0 and hamsters[i-1] == '.':                    
                     ans += 1
                 else:
                     return -1                                            
