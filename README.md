@@ -15,6 +15,7 @@ https://leetcode.com/problemset/algorithms/
 |2256|Minimum Average Difference|m|Prefix Sum|
 |2425|Bitwise XOR of All Pairings|m|XOR 計算|
 |2086|Minimum Number of Food Buckets to Feed the Hamsters|m|Greedy|
+|3524|Find X Value of Array I|m|Dynamic Programming|
 |3561|Resulting String After Adjacent Removals|m|stack|
 |3884|First Matching Character From Both Ends|e|雙指針|
 
