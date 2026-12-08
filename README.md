@@ -9,8 +9,12 @@ https://leetcode.com/problemset/algorithms/
 
 | 題名 | 題號 | 難度 | Memo|
 | --- | --- | --- |--- |
+|496|Next Greater Element I|e|monotonic stack|
+|962|Maximum Width Ramp|m|monotonic stack|
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
+|2256|Minimum Average Difference|m|Prefix Sum|
 |2425|Bitwise XOR of All Pairings|m|XOR 計算|
+|2086|Minimum Number of Food Buckets to Feed the Hamsters|m|Greedy|
 |3561|Resulting String After Adjacent Removals|m|stack|
 |3884|First Matching Character From Both Ends|e|雙指針|
 
