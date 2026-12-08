@@ -7,8 +7,9 @@ https://leetcode.com/problemset/algorithms/
 * 494 
 3947
 
-| 題名 | 題號 | 難度 | Memo|
+| 題號 | 題名 | 難度 | Memo|
 | --- | --- | --- |--- |
+|332|Reconstruct Itinerary|h|Eulerian Path|
 |496|Next Greater Element I|e|monotonic stack|
 |962|Maximum Width Ramp|m|monotonic stack|
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
