@@ -13,6 +13,7 @@ https://leetcode.com/problemset/algorithms/
 |496|Next Greater Element I|e|monotonic stack|
 |962|Maximum Width Ramp|m|monotonic stack|
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
+|2097|Valid Arrangement of Pairs|h|Eulerian Path|
 |2256|Minimum Average Difference|m|Prefix Sum|
 |2425|Bitwise XOR of All Pairings|m|XOR 計算|
 |2086|Minimum Number of Food Buckets to Feed the Hamsters|m|Greedy|
