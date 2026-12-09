@@ -15,6 +15,8 @@ https://leetcode.com/problemset/algorithms/
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
 |2097|Valid Arrangement of Pairs|h|Eulerian Path|
 |2256|Minimum Average Difference|m|Prefix Sum|
+|2301|Match Substring After Replacement|h|
+Hash Table, String Matching 難得可以用暴力解......|
 |2425|Bitwise XOR of All Pairings|m|XOR 計算|
 |2086|Minimum Number of Food Buckets to Feed the Hamsters|m|Greedy|
 |3524|Find X Value of Array I|m|Dynamic Programming|
