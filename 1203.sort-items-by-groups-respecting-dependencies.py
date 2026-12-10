@@ -11,52 +11,46 @@ class Solution:
     def sortItems(self, n: int, m: int, group: list[int], beforeItems: list[list[int]]) -> list[int]:
         indegree = [0] * n
         after = defaultdict(list)
-
-        indegreeGroup = [0] * m
+        
         groupDic = defaultdict(set)        
-        beforeGroups = defaultdict(set)  
-        afterGroups = defaultdict(set)        
+        beforeGroups = defaultdict(set)
+        afterGroups = defaultdict(set)
 
         for i, items in enumerate(beforeItems):
-            indegree[i] = len(items)
-            groupDic[group[i]].add(i)
-            
+
+            if group[i] == -1:
+                group[i] = m
+                m += 1
+                       
             for b in items:                
                 after[b].append(i)
-                
+                                
                 if group[i] != group[b]:
                     beforeGroups[group[i]].add(b)                              
                     afterGroups[b].add(group[i])
 
+            indegree[i] = len(items)
+            groupDic[group[i]].add(i)
 
-        print(groupDic)
-
-
-            
+        indegreeGroup = [0] * m
 
         for i in range(m):
             indegreeGroup[i] = len(beforeGroups[i])
-
-        print(indegree, after)
-        print('group', beforeGroups, afterGroups, groupDic, indegreeGroup)
-       
 
         queGroup = deque()
         for i, d in enumerate(indegreeGroup):
             if d == 0:
                 queGroup.append(i)
 
-        print('queGroup', queGroup)
-
         ans = []
 
         def sortItems(currGroup: int):
-            if currGroup == 1:
-                ...
 
             que = deque()
 
-            for i in groupDic[currGroup].copy():
+            c = groupDic[currGroup].copy()
+
+            for i in c:
                 if indegree[i] == 0:
                     que.append(i)
                     groupDic[currGroup].remove(i)            
@@ -70,31 +64,19 @@ class Solution:
 
                     if indegree[a] == 0 and group[a] == currGroup:
                         que.append(a)
-                        groupDic[currGroup].remove(a)
+                        groupDic[currGroup].remove(a)                    
 
-                    if group[a] != -1:
-                        indegreeGroup[group[a]] -= 1
+                for g in afterGroups[b]:
+                    indegreeGroup[g] -= 1
+                    if indegreeGroup[g] == 0:
+                        queGroup.append(g)
 
-                        if indegreeGroup[group[a]] == 0:
-                            queGroup.append(group[a])
-
-            print('done', currGroup, indegree, indegreeGroup)
-                        
-        sortItems(-1)
         while queGroup:
             g = queGroup.popleft()
             sortItems(g)
-            sortItems(-1)
-       
-        sortItems(-1)
-
-        print(ans)
 
         if len(ans) != n:
             return []
-
-
-
 
         return ans
 
