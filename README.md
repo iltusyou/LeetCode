@@ -13,24 +13,22 @@ https://leetcode.com/problemset/algorithms/
 |332|Reconstruct Itinerary|h|Eulerian Path|
 |496|Next Greater Element I|e|monotonic stack|
 |962|Maximum Width Ramp|m|monotonic stack|
-
 |1203|Sort Items by Groups Respecting Dependencies|h|Topological Sort|
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
 |1844|Replace All Digits with Characters|e||
 |1992|Find All Groups of Farmland|m|Depth-First Search|
-
 |2097|Valid Arrangement of Pairs|h|Eulerian Path|
 |2256|Minimum Average Difference|m|Prefix Sum|
-|2301|Match Substring After Replacement|h|
-Hash Table, String Matching 難得可以用暴力解......|
+|2301|Match Substring After Replacement|h|Hash Table, String Matching 難得可以用暴力解......|
 |2425|Bitwise XOR of All Pairings|m|XOR 計算|
 |2086|Minimum Number of Food Buckets to Feed the Hamsters|m|Greedy|
 |2295|Replace Elements in an Array|m|Hash Table|
-
 |3524|Find X Value of Array I|m|Dynamic Programming|
 |3561|Resulting String After Adjacent Removals|m|stack|
 |3732|Maximum Product of Three Elements After One Replacement|m|Greedy|
-|3884|First Matching Character From Both Ends|e|雙指針|
+|3884|First Matching Character From Both Ends|e|Two Pointers|
+|3983|Subsequence After One Replacement|m|Two Pointers|
+
                    
 ## 字串操作
 1190
