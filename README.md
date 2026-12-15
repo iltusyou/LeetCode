@@ -17,7 +17,7 @@ https://leetcode.com/problemset/algorithms/
 |1203|Sort Items by Groups Respecting Dependencies|h|Topological Sort|
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
 |1844|Replace All Digits with Characters|e||
-
+|1992|Find All Groups of Farmland|m|Depth-First Search|
 
 |2097|Valid Arrangement of Pairs|h|Eulerian Path|
 |2256|Minimum Average Difference|m|Prefix Sum|
