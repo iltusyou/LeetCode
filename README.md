@@ -12,9 +12,11 @@ https://leetcode.com/problemset/algorithms/
 |210|Course Schedule II|m|Topological Sort|
 |332|Reconstruct Itinerary|h|Eulerian Path|
 |496|Next Greater Element I|e|monotonic stack|
+|835|Image Overlap|m|Matrix|
 |962|Maximum Width Ramp|m|monotonic stack|
 |1203|Sort Items by Groups Respecting Dependencies|h|Topological Sort|
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
+|1621|Number of Sets of K Non-Overlapping Line Segments|m|Dynamic Programming|
 |1844|Replace All Digits with Characters|e||
 |1992|Find All Groups of Farmland|m|Depth-First Search|
 |2097|Valid Arrangement of Pairs|h|Eulerian Path|
@@ -26,6 +28,7 @@ https://leetcode.com/problemset/algorithms/
 |3524|Find X Value of Array I|m|Dynamic Programming|
 |3561|Resulting String After Adjacent Removals|m|stack|
 |3732|Maximum Product of Three Elements After One Replacement|m|Greedy|
+|3738|Longest Non-Decreasing Subarray After Replacing at Most One Elemen|m|Dynamic Programming|
 |3884|First Matching Character From Both Ends|e|Two Pointers|
 |3983|Subsequence After One Replacement|m|Two Pointers|
 
