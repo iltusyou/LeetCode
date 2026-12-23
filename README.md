@@ -12,7 +12,9 @@ https://leetcode.com/problemset/algorithms/
 |210|Course Schedule II|m|Topological Sort|
 |332|Reconstruct Itinerary|h|Eulerian Path|
 |496|Next Greater Element I|e|monotonic stack|
+|739|Daily Temperatures|m|Monotonic Stack|
 |835|Image Overlap|m|Matrix|
+|907|Sum of Subarray Minimums|m|Monotonic Stack|
 |962|Maximum Width Ramp|m|monotonic stack|
 |1203|Sort Items by Groups Respecting Dependencies|h|Topological Sort|
 |1475|Final Prices With a Special Discount in a Shop|e|monotonic stack|
@@ -20,6 +22,7 @@ https://leetcode.com/problemset/algorithms/
 |1844|Replace All Digits with Characters|e||
 |1992|Find All Groups of Farmland|m|Depth-First Search|
 |2097|Valid Arrangement of Pairs|h|Eulerian Path|
+|2104|Sum of Subarray Ranges|m|Monotonic Stack|
 |2256|Minimum Average Difference|m|Prefix Sum|
 |2301|Match Substring After Replacement|h|Hash Table, String Matching 難得可以用暴力解......|
 |2425|Bitwise XOR of All Pairings|m|XOR 計算|
