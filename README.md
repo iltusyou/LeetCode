@@ -43,6 +43,20 @@ https://leetcode.com/problemset/algorithms/
 ## 字串操作
 1190
 
+## Enumeration 枚舉
+### E
+3483. Unique 3-Digit Even Numbers
+
+### M
+3872. Longest Arithmetic Sequence After Changing At Most One Element
+
+## Prefix Sum
+### E
+3903. Smallest Stable Index I
+
+### M
+3904. Smallest Stable Index II
+
 ## 背包
 1049：0/1 背包，最大化
 494：0/1 背包，計數
@@ -54,6 +68,8 @@ https://leetcode.com/problemset/algorithms/
 
 ## 貪心算法
 3947 
+
+
 
 ## Math
 319. Bulb Switcher
