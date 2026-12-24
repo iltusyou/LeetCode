@@ -24,6 +24,7 @@ https://leetcode.com/problemset/algorithms/
 |2097|Valid Arrangement of Pairs|h|Eulerian Path|
 |2104|Sum of Subarray Ranges|m|Monotonic Stack|
 |2256|Minimum Average Difference|m|Prefix Sum|
+|2265|Count Nodes Equal to Average of Subtree|m|Depth-First Search, Binary Tree|
 |2301|Match Substring After Replacement|h|Hash Table, String Matching 難得可以用暴力解......|
 |2425|Bitwise XOR of All Pairings|m|XOR 計算|
 |2086|Minimum Number of Food Buckets to Feed the Hamsters|m|Greedy|
@@ -32,6 +33,9 @@ https://leetcode.com/problemset/algorithms/
 |3561|Resulting String After Adjacent Removals|m|stack|
 |3732|Maximum Product of Three Elements After One Replacement|m|Greedy|
 |3738|Longest Non-Decreasing Subarray After Replacing at Most One Elemen|m|Dynamic Programming|
+|3870|Count Commas in Range|e|Math|
+|3871|Count Commas in Range II|m|Math|
+|3872|Longest Arithmetic Sequence After Changing At Most One Element|m|
 |3884|First Matching Character From Both Ends|e|Two Pointers|
 |3983|Subsequence After One Replacement|m|Two Pointers|
 
@@ -51,5 +55,5 @@ https://leetcode.com/problemset/algorithms/
 ## 貪心算法
 3947 
 
-
-
+## Math
+319. Bulb Switcher
