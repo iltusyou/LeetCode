@@ -56,6 +56,7 @@ https://leetcode.com/problemset/algorithms/
 
 ### M
 3904. Smallest Stable Index II
+3964. Minimum Lights to Illuminate a Road
 
 ## 背包
 1049：0/1 背包，最大化
@@ -72,4 +73,9 @@ https://leetcode.com/problemset/algorithms/
 
 
 ## Math
+### E
+3875. Construct Uniform Parity Array I
+
+### M
 319. Bulb Switcher
+3876. Construct Uniform Parity Array II
