@@ -39,11 +39,17 @@ https://leetcode.com/problemset/algorithms/
 |3884|First Matching Character From Both Ends|e|Two Pointers|
 |3983|Subsequence After One Replacement|m|Two Pointers|
 
+## Simulation
+### E
+3894. Traffic Signal Color
+
+
                    
 ## 字串操作
 1190
 
 ## Enumeration 枚舉
+
 ### E
 3483. Unique 3-Digit Even Numbers
 
@@ -51,12 +57,21 @@ https://leetcode.com/problemset/algorithms/
 3872. Longest Arithmetic Sequence After Changing At Most One Element
 
 ## Prefix Sum
+
 ### E
 3903. Smallest Stable Index I
 
 ### M
 3904. Smallest Stable Index II
 3964. Minimum Lights to Illuminate a Road
+
+## Hash Table
+
+### E
+3731. Find Missing Elements
+
+
+
 
 ## 背包
 1049：0/1 背包，最大化
@@ -71,11 +86,23 @@ https://leetcode.com/problemset/algorithms/
 3947 
 
 
+## Graph Theory
+
+### M
+3310. Remove Methods From Project
+
+
 
 ## Math
+
 ### E
 3875. Construct Uniform Parity Array I
 
 ### M
 319. Bulb Switcher
 3876. Construct Uniform Parity Array II
+
+## Bit Manipulation
+
+### M
+672. Bulb Switcher II
