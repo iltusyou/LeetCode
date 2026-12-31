@@ -68,10 +68,15 @@ https://leetcode.com/problemset/algorithms/
 ## Hash Table
 
 ### E
+3718. Smallest Missing Multiple of K
 3731. Find Missing Elements
 
+## Two Pointers
+3069. Distribute Elements Into Two Arrays I
 
 
+### M
+3302. Find the Lexicographically Smallest Valid Sequence
 
 ## 背包
 1049：0/1 背包，最大化
@@ -82,8 +87,11 @@ https://leetcode.com/problemset/algorithms/
 474：二維 0/1 背包
 3946：混合背包
 
-## 貪心算法
+## Greedy
 3947 
+
+### M
+3302. Find the Lexicographically Smallest Valid Sequence
 
 
 ## Graph Theory
@@ -100,6 +108,8 @@ https://leetcode.com/problemset/algorithms/
 
 ### M
 319. Bulb Switcher
+1927. Sum Game
+3622. Check Divisibility by Digit Sum and Product
 3876. Construct Uniform Parity Array II
 
 ## Bit Manipulation
